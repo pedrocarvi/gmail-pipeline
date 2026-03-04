@@ -18,14 +18,15 @@ La API utiliza la Gmail API de Google en modo solo lectura (gmail.readonly) y pe
 
 Clonar el repositorio:
 ```
-git clone https://github.com/tu-usuario/gmail-emails-api.git
-cd gmail-emails-api
+git clone https://github.com/pedrocarvi/gmail-pipeline
+cd gmail-pipeline
 ```
 
 Instalar dependencias:
 ```
 npm install
 ```
+Necesario tener node o nvs/nvm instalados
 
 ## Configuración
 
